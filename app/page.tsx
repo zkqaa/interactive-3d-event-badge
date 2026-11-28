@@ -36,10 +36,10 @@ export default function Register() {
     <div className="relative h-screen w-full bg-transparent">
       <div className="flex h-screen w-full bg-transparent">
         <Canvas
-          camera={{ position: [0, 0, 11], fov: 25 }}
-          // 2. Tambahkan alpha: true di dalam gl agar WebGL transparan
+          dpr={[1, 1.5]}
+          camera={{ position: [2.2, 0, 11], fov: 25 }}
           gl={{ toneMapping: NeutralToneMapping, alpha: true }}
-          style={{ backgroundColor: "transparent" }}
+          style={{ backgroundColor: "transparent", touchAction: "none" }}
         >
           <ambientLight intensity={Math.PI} />
           <Physics
